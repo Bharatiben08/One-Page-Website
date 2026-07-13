@@ -1,0 +1,40 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 20px;
+    background-color: lightgreen;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+nav {
+    background-color: seagreen;
+    padding: 10px;
+}
+
+nav a {
+    color: white ;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+section {
+    margin-top: 30px;
+}
+
+img {
+    border: 2px solid #333;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px;
+    background-color: #2e8b57;
+    color: white;
+}
