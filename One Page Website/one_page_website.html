@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Amazing Animals</title>
+    <link rel="stylesheet" href="css\style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#videos">Videos</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+
+    <section id="home">
+        <h1 align="Center">Welcome to Amazing Animals</h1>
+
+        <p>
+            Animals are an important part of our planet. They live in forests,
+            oceans, deserts, and mountains. This website introduces some amazing
+            animals from around the world.
+        </p>
+        <p>
+            Welcome to Amazing Animals! This website is created to explore the
+            fascinating world of animals. Animals are an important part of our
+            ecosystem and each species has unique features, behaviors, and
+            characteristics.
+        </p>
+        <p>
+            From the strength of lions and tigers to the intelligence of elephants
+            and the cuteness of pandas, every animal plays an important role in
+            maintaining the balance of nature. Explore our animal gallery, watch
+            interesting wildlife videos, and learn more about these amazing
+            creatures.
+       </p>
+
+    </section>
+
+    <hr>
+
+
+    <section id="gallery">
+
+        <h2>Animal Gallery</h2>
+
+        <div class="row">
+  <div class="column">
+    <img src="image/lion.jpg" onclick="openModal();currentSlide(1)" class="hover-shadow">
+  </div>
+  <div class="column">
+    <img src="image/elephant.jpg" onclick="openModal();currentSlide(2)" class="hover-shadow">
+  </div>
+  <div class="column">
+    <img src="image/panda.jpg" onclick="openModal();currentSlide(3)" class="hover-shadow">
+  </div>
+  <div class="column">
+    <img src="image/tiger.jpg" onclick="openModal();currentSlide(4)" class="hover-shadow">
+  </div>
+</div>
+
+<!-- The Modal/Lightbox -->
+<div id="myModal" class="modal">
+  <span class="close cursor" onclick="closeModal()">&times;</span>
+  <div class="modal-content">
+
+    <div class="mySlides">
+      <div class="numbertext">1 / 4</div>
+      <img src="image/lion.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides">
+      <div class="numbertext">2 / 4</div>
+      <img src="image/elephant.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides">
+      <div class="numbertext">3 / 4</div>
+      <img src="image/panda.jpg" style="width:100%">
+    </div>
+
+    <div class="mySlides">
+      <div class="numbertext">4 / 4</div>
+      <img src="image/tiger.jpg" style="width:100%">
+    </div>
+
+    <!-- Next/previous controls -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+    <!-- Caption text -->
+    <div class="caption-container">
+      <p id="caption"></p>
+    </div>
+
+    <!-- Thumbnail image controls -->
+    <div class="column">
+      <img class="demo" src="image/lion.jpg" onclick="currentSlide(1)" alt="Nature">
+    </div>
+
+    <div class="column">
+      <img class="demo" src="image/elephant.jpg" onclick="currentSlide(2)" alt="Snow">
+    </div>
+
+    <div class="column">
+      <img class="demo" src="image/panda.jpg" onclick="currentSlide(3)" alt="Mountains">
+    </div>
+
+    <div class="column">
+      <img class="demo" src="image/tiger.jpg" onclick="currentSlide(4)" alt="Lights">
+    </div>
+  </div>
+</div>
+
+    </section>
+
+    <hr>
+    <section id="videos">
+
+        <h2>Animal Video</h2>
+
+        <iframe
+            width="#"
+            height="#"
+             src="VEDIO.mp4"
+            title="Animal Video"
+            allowfullscreen>
+        </iframe>
+
+
+    </section>
+
+    <hr>
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <label>Name:</label><br>
+            <input type="text" name="name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Favorite Animal:</label><br>
+            <input type="text" name="animal"><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="5" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Amazing Animals Website</p>
+        <p>Created for HTML One Page Website Assignment</p>
+    </footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
